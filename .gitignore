@@ -1,0 +1,6 @@
+.env*
+requirements.txt
+__pycache__/
+pyvenv/
+venv/
+env/
